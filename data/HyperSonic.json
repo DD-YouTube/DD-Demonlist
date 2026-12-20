@@ -21,6 +21,18 @@
         "position": 9,
         "change": -1,
         "reason": "The Grotto got placed above"
+        },
+        { 
+            "date": "2026-12-19",
+        "position": 10,
+        "change": -1,
+        "reason": "Knights of Thunder got placed above"
+        },
+        { 
+            "date": "2026-12-19",
+        "position": 11,
+        "change": -1,
+        "reason": "Allegiance got placed above"
         }
     ],
     "records": [
