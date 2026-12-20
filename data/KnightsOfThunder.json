@@ -1,0 +1,28 @@
+{
+    "id": 86412942,
+    "name": "Knights of Thunder",
+    "author": "Hangerlord",
+    "creators": ["HangerLord"],
+    "verifier": "Helix",
+    "verification": "https://www.youtube.com/watch?v=npIZ8TGMDvk",
+    "percentToQualify": "66",
+    "enjoyment": "95/100",
+    "difficulty": "Extreme Demon",
+    "description": "DD's first ever top 300. It was really fun for him.",
+    "history": [
+        { 
+            "date": "2026-12-19",
+        "position": 1,
+        "change": 0,
+        "reason": "Knights of Thunder got placed at #1"
+        }
+    ],
+    "records": [
+        {
+            "user": "DD",
+            "link": "https://www.youtube.com/watch?v=-fS9SLuf16A",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
