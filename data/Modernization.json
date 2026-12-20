@@ -15,6 +15,18 @@
         "position": 22,
         "change": 0,
         "reason": "Modernization got placed at #22"
+        },
+        { 
+            "date": "2026-12-19",
+        "position": 23,
+        "change": -1,
+        "reason": "Knights of Thunder got placed above"
+        },
+        { 
+            "date": "2026-12-19",
+        "position": 24,
+        "change": -1,
+        "reason": "Allegiance got placed above"
         }
     ],
     "records": [
